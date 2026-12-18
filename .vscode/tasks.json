@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Iniciar sistema de reservaciones",
+    "type": "process",
+    "command": "powershell.exe",
+    "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/Ejecutar.ps1"],
+    "options": {"cwd": "${workspaceFolder}"},
+    "problemMatcher": [],
+    "presentation": {"reveal": "always", "panel": "dedicated"},
+    "group": {"kind": "build", "isDefault": true}
+  }]
+}
